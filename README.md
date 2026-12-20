@@ -2,6 +2,8 @@
 
 Welcome to the MERN Stack! This guide will help you set up a MERN stack application step-by-step.
 
+> Maintained by [Aman Kumar Sinha](https://amankumarsinha.com) — Software Engineer.
+
 ## License
 
 This project is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/).
@@ -3010,3 +3012,9 @@ app.use('/api/admin', adminRoute);
 - **Integrated the route** into the main app file and tested the endpoint using Postman.
 
 This setup will make it easy to expand our admin functionality for managing users. 🎉
+
+---
+
+## Author
+
+- **Aman Kumar Sinha** — [Portfolio](https://amankumarsinha.com) · [GitHub](https://github.com/aman-sinha-dev) · [LinkedIn](https://www.linkedin.com/in/amankumarsinha/)
